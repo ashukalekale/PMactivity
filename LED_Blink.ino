@@ -1,12 +1,12 @@
-int ledPin = 13;
+int ledPin = 13;  // LED connected to digital pin 13
 
 void setup() {
-  pinMode(ledPin, OUTPUT);
+  pinMode(ledPin, OUTPUT);  // Set pin 13 as output
 }
 
 void loop() {
-  digitalWrite(ledPin, HIGH);
-  delay(1000);
-  digitalWrite(ledPin, LOW);
-  delay(1000);
+  digitalWrite(ledPin, HIGH);  // Turn LED ON
+  delay(1000);                  // Wait 1 second
+  digitalWrite(ledPin, LOW);   // Turn LED OFF
+  delay(1000);                  // Wait 1 second
 }
